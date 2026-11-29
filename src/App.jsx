@@ -7,6 +7,7 @@ import About from './components/About.jsx'
 import Reviews from './components/Reviews.jsx'
 import WhyChooseUs from './components/WhyChooseUs.jsx'
 import HowItWorks from './components/HowItWorks.jsx'
+import ServiceAreas from './components/ServiceAreas.jsx'
 import FAQ from './components/FAQ.jsx'
 import FloatingWhatsApp from './components/FloatingWhatsApp.jsx'
 import Contact from './components/Contact.jsx'
@@ -29,6 +30,7 @@ export default function App() {
         <Pricing />
         <About />
         <Reviews />
+        <ServiceAreas />
         <FAQ />
         <Contact />
       </main>

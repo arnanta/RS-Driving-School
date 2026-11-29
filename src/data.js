@@ -8,11 +8,28 @@ export const business = {
   phonePrimary: '8240549507',
   phoneSecondary: '8100246384',
   whatsapp: '918240549507',
-  location: 'Near Jayshree Post Office, Kolkata',
+  location: 'Near Jayshree Post Office, Joyshree Park, Behala, Kolkata',
   hoursLabel: 'Mon – Sun',
-  hoursValue: '6:00 – 5:00',
+  hoursValue: '6 AM – 5 PM',
   rating: 5.0,
 }
+
+// Neighbourhoods we teach in — shown in the "Areas we serve" section and in
+// the structured data Google reads. Edit freely.
+export const areas = [
+  'Behala',
+  'Joyshree Park',
+  'Sarsuna',
+  'Thakurpukur',
+  'Parnasree',
+  'Barisha',
+  'Silpara',
+  'Haridevpur',
+  'Behala Chowrasta',
+  'Taratala',
+  'New Alipore',
+  'Tollygunge',
+]
 
 export const trustPoints = [
   { icon: 'instructor', label: 'Experienced Instructors' },
@@ -234,11 +251,15 @@ export const faqs = [
   },
   {
     q: 'When are classes held?',
-    a: 'Every day, 7:00 to 20:00. Tell us your preferred time when you enquire.',
+    a: 'Every day, 6 AM to 5 PM. Tell us your preferred time when you enquire.',
   },
   {
     q: 'Where are you located?',
-    a: 'Near Jayshree Post Office, Kolkata. Use the location link in the contact section for directions.',
+    a: 'Near Jayshree Post Office, Joyshree Park, Behala, Kolkata. Use the location link in the contact section for directions.',
+  },
+  {
+    q: 'Is there a driving school near Behala or Joyshree Park?',
+    a: 'Yes — RS Driving School is based near Jayshree Post Office in Joyshree Park, Behala. We teach car, bike and scooty driving to students from Behala, Sarsuna, Thakurpukur, Parnasree, Barisha, Silpara, Haridevpur and nearby areas of South Kolkata.',
   },
   {
     q: 'How do I book?',
@@ -247,7 +268,7 @@ export const faqs = [
 ]
 
 export const experienceOptions = ['Complete beginner', 'Some experience', 'Need confidence']
-export const timeOptions = ['Morning (7–12)', 'Afternoon (12–4)', 'Evening (4–8)', 'Flexible']
+export const timeOptions = ['Early morning (6–9)', 'Morning (9–12)', 'Afternoon (12–5)', 'Flexible']
 
 export const courseOptions = [
   'Car — Without Licence',

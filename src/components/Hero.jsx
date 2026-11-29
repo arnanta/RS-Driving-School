@@ -67,7 +67,7 @@ export default function Hero() {
       <div className="hero-glow" aria-hidden="true" />
       <div className="container">
         <div className="hero-copy">
-          <span className="eyebrow">Driving school near Jayashree Post Office, Behala</span>
+          <span className="eyebrow">Driving school in Behala · Joyshree Park, Kolkata</span>
           <h1>
             <span className="accent-red">Learn to drive</span>
             <br />
@@ -75,7 +75,7 @@ export default function Hero() {
           </h1>
           <p className="lede">
             Car, bike &amp; scooty training in Kolkata with {business.owner} — patient one-to-one
-            lessons near Jayshree Post Office, packages from ₹{startingPrice.toLocaleString('en-IN')}.
+            lessons in Behala near Jayshree Post Office, Joyshree Park — packages from ₹{startingPrice.toLocaleString('en-IN')}.
           </p>
           <div className="hero-cta">
             <a className="btn btn-primary" href="#contact">
