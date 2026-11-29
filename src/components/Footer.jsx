@@ -15,7 +15,7 @@ export default function Footer() {
             <p className="footer-tagline">{business.tagline}</p>
             <p style={{ marginTop: 10, fontSize: '0.9rem' }}>
               {business.name}, run by {business.owner} — car, bike and scooty training with
-              licence assistance, near Jayshree Post Office, Kolkata.
+              licence assistance — a driving school in Behala, Kolkata, near Jayshree Post Office, Joyshree Park.
             </p>
           </div>
 

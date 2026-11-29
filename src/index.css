@@ -653,3 +653,9 @@ p { color: var(--ink-soft); max-width: 62ch; }
 
 /* ---------- Utility ---------- */
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---------- Areas we serve ---------- */
+.areas-list { display: flex; flex-wrap: wrap; gap: 10px; }
+.areas-list li { padding: 8px 16px; border-radius: 999px; border: 1px solid var(--line-strong); background: var(--surface); font-size: 0.9rem; font-weight: 500; color: var(--ink-soft); }
+.section-alt .areas-list li { background: var(--paper); }
+.areas-copy { margin-top: 24px; max-width: 70ch; font-size: 0.95rem; }
